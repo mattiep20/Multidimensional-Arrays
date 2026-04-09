@@ -1,0 +1,48 @@
+## Create a multidimensional array for students and pets
+students = [
+    'Prof J',
+    'Alf',
+    'Max',
+    'Jen'
+]
+
+# For each student, initialize pets to empty array
+pets = []
+for student in students:
+    pets.append([])
+
+## Add pets for each student
+pets[0].append('Marvin')
+pets[0].append('Doris')
+pets[0].append('Faye')
+
+pets[1].append('Dice')
+pets[1].append('Bones')
+
+pets[2].append('Scone')
+pets[2].append('Biscuit')
+
+pets[3].append('Chewbacca')
+pets[3].append('Jabba')
+pets[3].append('Lando')
+
+# Loop through students
+for i in range(0, len(students), 1):
+
+    # Print current student
+    print(students[i], end=': ')
+
+    # Get list of pets for student
+    student_pets = pets[i]
+
+    # Print all pets for student
+    for j in range(0, len(student_pets), 1):
+        print(student_pets[j], end='')
+
+        # Print either a ", " or a newline if last item
+        if j == len(student_pets) - 1:
+            # Last item
+            print()
+        else:
+            # Not last item
+            print(', ', end='')
